@@ -32,6 +32,9 @@ The `operated` / `affiliated` split is a heuristic based on where each core's pa
 ```bash
 uv run python shared_resources/scrape.py            # refresh
 uv run --extra sr python shared_resources/server.py # MCP over stdio
+# streamable HTTP at http://100.74.53.55:8765/mcp (no auth: bind the tailnet IP only)
+MCP_ALLOWED_HOSTS=onclappc02.tail892754.ts.net \
+  uv run --extra sr python shared_resources/server.py --http 100.74.53.55:8765
 ```
 
 MCP client config (Claude Desktop / pi / Claude Code):
