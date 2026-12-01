@@ -54,13 +54,53 @@ def list_resources(cancer_center: str | None = None, category: str | None = None
     return out
 
 
+# Question boilerplate that would otherwise outscore the content words.
+STOP = {
+    "a",
+    "an",
+    "and",
+    "are",
+    "at",
+    "can",
+    "core",
+    "cores",
+    "do",
+    "does",
+    "for",
+    "from",
+    "get",
+    "how",
+    "i",
+    "in",
+    "is",
+    "it",
+    "me",
+    "much",
+    "of",
+    "on",
+    "or",
+    "our",
+    "the",
+    "to",
+    "we",
+    "what",
+    "where",
+    "which",
+    "who",
+    "whom",
+    "why",
+    "with",
+    "you",
+}
+
+
 def _tokens(text: str) -> list[str]:
     return re.findall(r"[a-z0-9]+", text.lower())
 
 
 @cache
-def _index() -> tuple[dict[str, Counter], dict[str, list[str]], dict[str, float]]:
-    """Per-core token counts (directory fields count 3x), page lines, and idf."""
+def _index() -> tuple[dict[str, Counter], dict[str, list[str]], dict[str, float], float]:
+    """Per-core token counts (directory fields count 3x), page lines, idf, avg length."""
     counts, lines = {}, {}
     for cid, c in cores().items():
         head = json.dumps([c["name"], c["mission"], c["services"], c["categories"], c["staff"]])
@@ -69,21 +109,24 @@ def _index() -> tuple[dict[str, Counter], dict[str, list[str]], dict[str, float]
         )
         counts[cid] = Counter(_tokens(head) * 3 + _tokens("\n".join(lines[cid])))
     df = Counter(t for c in counts.values() for t in c)
-    idf = {t: math.log(len(counts) / n) for t, n in df.items()}
-    return counts, lines, idf
+    n = len(counts)
+    idf = {t: math.log(1 + (n - k + 0.5) / (k + 0.5)) for t, k in df.items()}
+    avg = sum(c.total() for c in counts.values()) / n
+    return counts, lines, idf, avg
 
 
 def search(query: str, cancer_center: str | None = None, limit: int = 10) -> list[dict]:
-    """Ranked keyword search over directory fields and crawled page text.
+    """BM25 over directory fields (3x weight) and crawled page text.
     Returns summaries plus the best-matching lines."""
-    # ponytail: tf-idf-ish over whole words; swap for BM25/embeddings if answers get noisy
-    counts, lines, idf = _index()
-    terms = [t for t in set(_tokens(query)) if idf.get(t, 0) > 0]
+    # ponytail: BM25 over whole words; add embeddings if paraphrased questions miss
+    counts, lines, idf, avg = _index()
+    terms = [t for t in set(_tokens(query)) - STOP if t in idf]
     hits = []
     for cid, c in cores().items():
         if cancer_center and c["cancer_center"]["status"] != cancer_center:
             continue
-        score = sum(idf[t] * math.log1p(counts[cid][t]) for t in terms)
+        norm = 1.2 * (0.25 + 0.75 * counts[cid].total() / avg)
+        score = sum(idf[t] * counts[cid][t] * 2.2 / (counts[cid][t] + norm) for t in terms)
         if score <= 0:
             continue
 
@@ -107,6 +150,13 @@ def get_resource(core_id: str, include_page_text: bool = False) -> dict | None:
 if __name__ == "__main__":  # self-check against the committed catalog
     statuses = {c["cancer_center"]["status"] for c in cores().values()}
     assert statuses <= set(CC_STATUSES), statuses
+    for q, want in [
+        ("Who is the director of the genomics core?", "Genomics"),
+        ("Where can I get CyTOF mass cytometry and how much does it cost?", "Flow Cytometry"),
+        ("tissue histology IHC staining", "Histology"),
+    ]:
+        top = search(q, limit=3)
+        assert any(want in r["name"] for r in top), (q, [r["name"] for r in top])
     flow = search("flow cytometry cell sorter", cancer_center="operated")
     assert flow and "Flow Cytometry" in flow[0]["name"], flow[:1]
     assert all(r["cancer_center"]["status"] == "operated" for r in flow)

@@ -25,7 +25,9 @@ mcp = MCPServer(
         "'affiliated' = listed as a Cancer Center SR but hosted/run by another campus unit; "
         "'none' = not on the Cancer Center list. Use search for questions about services, "
         "instruments, people or prices, then get_shared_resource(include_page_text=True) for "
-        "detail. Cite the website URL; data is a scrape and may be stale."
+        "detail. Staff in the directory record can disagree with the core's own website "
+        "text; prefer the website pages and say when they conflict. Cite the website URL; "
+        "data is a scrape and may be stale."
     ),
 )
 

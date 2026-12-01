@@ -19,6 +19,7 @@ import json
 import re
 import sys
 import time
+from collections import Counter
 from functools import cache
 from pathlib import Path
 from urllib.parse import parse_qs, urljoin, urlsplit
@@ -229,6 +230,16 @@ def annotate_cancer_center(cores: list[dict], srs: list[dict]) -> None:
             cores.append(owners[0])
         for c in owners:
             attach(c, sr, link)
+    # Components: a directory core whose site sits under a CC core's site
+    # (Medicinal Chemistry under D3SR's pharmacy page).
+    for parent in [c for c in cores if c["cancer_center"]["cc_shared_resource"] and c["website"]]:
+        for c in cores:
+            if (
+                not c["cancer_center"]["cc_shared_resource"]
+                and c["website"]
+                and norm(c["website"]).startswith(norm(parent["website"]) + "/")
+            ):
+                attach(c, {"name": parent["cancer_center"]["cc_shared_resource"]}, c["website"])
     for c in cores:
         if c["cancer_center"]["cc_shared_resource"]:
             # ponytail: "operated" = some page for it lives on the CC site; otherwise it
@@ -263,7 +274,22 @@ def crawl(url: str) -> list[dict]:
     return pages
 
 
-RRID = re.compile(r"RRID:?\s*(SCR_\d+)")
+RRID = re.compile(r"([^\n()]*)\(?\s*RRID:?\s*(SCR_\d+)")
+
+
+def rrids(core: dict, text: str, shared_site: bool) -> list[dict]:
+    """RRIDs with the label they're printed next to ("Cytogenetics (RRID: SCR_021991)").
+    Directory entries that share one website (the three PSR sub-cores) keep only the
+    RRIDs whose label shares a word with their name suffix, so each publication join
+    points at the right sub-core."""
+    found = {r: label.strip(" ():-").removeprefix("and ") for label, r in RRID.findall(text)}
+    suffix = core["name"].rpartition(" - ")[2] if shared_site and " - " in core["name"] else ""
+    words = {w for w in re.findall(r"[a-z]{4,}", suffix.lower())}
+    return [
+        {"rrid": r, "label": label}
+        for r, label in sorted(found.items())
+        if not words or words & set(re.findall(r"[a-z]{4,}", label.lower()))
+    ]
 
 
 def main() -> None:
@@ -274,13 +300,13 @@ def main() -> None:
             cores.append(parse_detail(cid, page))
     annotate_cancer_center(cores, cc_shared_resources())
 
+    site_count = Counter(c["website"] for c in cores)
     with (OUT / "pages.jsonl").open("w") as f:
         for c in cores:
             print(f"crawl {c['id']} {c['urls']}")
             pages = list({p["url"]: p for u in c["urls"] for p in crawl(u)}.values())
-            c["rrids"] = sorted(
-                set(RRID.findall("\n".join(p["text"] for p in pages) + json.dumps(c)))
-            )
+            text = "\n".join([c["mission"] or "", c["services"] or ""] + [p["text"] for p in pages])
+            c["rrids"] = rrids(c, text, site_count[c["website"]] > 1)
             for p in pages:
                 f.write(json.dumps({"core_id": c["id"], **p}) + "\n")
 

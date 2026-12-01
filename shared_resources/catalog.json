@@ -36,7 +36,10 @@
    "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/animal-imaging"
   ],
   "rrids": [
-   "SCR_021980"
+   {
+    "rrid": "SCR_021980",
+    "label": "University of Colorado Cancer Center Animal Imaging Irradiation Shared Resource Core Facility"
+   }
   ]
  },
  {
@@ -158,8 +161,14 @@
    "https://medschool.cuanschutz.edu/bioinformaticscore"
   ],
   "rrids": [
-   "SCR_021981",
-   "SCR_021983"
+   {
+    "rrid": "SCR_021981",
+    "label": "Biostatistics"
+   },
+   {
+    "rrid": "SCR_021983",
+    "label": "Bioinformatics"
+   }
   ]
  },
  {
@@ -370,7 +379,10 @@
    "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/cell-technologies"
   ],
   "rrids": [
-   "SCR_021982"
+   {
+    "rrid": "SCR_021982",
+    "label": "Cell Technologies"
+   }
   ]
  },
  {
@@ -677,7 +689,10 @@
    "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/flow-cytometry"
   ],
   "rrids": [
-   "SCR_022035"
+   {
+    "rrid": "SCR_022035",
+    "label": "Flow Cytometry"
+   }
   ]
  },
  {
@@ -712,7 +727,10 @@
    "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/functional-genomics"
   ],
   "rrids": [
-   "SCR_021987"
+   {
+    "rrid": "SCR_021987",
+    "label": "Functional Genomics Shared Resource"
+   }
   ]
  },
  {
@@ -862,7 +880,10 @@
    "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/genomics"
   ],
   "rrids": [
-   "SCR_021984"
+   {
+    "rrid": "SCR_021984",
+    "label": "Genomics Shared Resource"
+   }
   ]
  },
  {
@@ -977,7 +998,10 @@
    "https://medschool.cuanschutz.edu/immunology-immunotherapy/himsr"
   ],
   "rrids": [
-   "SCR_021985"
+   {
+    "rrid": "SCR_021985",
+    "label": "Please acknowledge the Human Immune Monitoring Shared Resource"
+   }
   ]
  },
  {
@@ -1552,10 +1576,10 @@
    "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/pathology-shared-resource"
   ],
   "rrids": [
-   "SCR_021989",
-   "SCR_021991",
-   "SCR_021994",
-   "SCR_021995"
+   {
+    "rrid": "SCR_021991",
+    "label": "Cytogenetics"
+   }
   ]
  },
  {
@@ -1595,10 +1619,10 @@
    "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/pathology-shared-resource"
   ],
   "rrids": [
-   "SCR_021989",
-   "SCR_021991",
-   "SCR_021994",
-   "SCR_021995"
+   {
+    "rrid": "SCR_021995",
+    "label": "Molecular Pathology"
+   }
   ]
  },
  {
@@ -1638,10 +1662,10 @@
    "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/pathology-shared-resource"
   ],
   "rrids": [
-   "SCR_021989",
-   "SCR_021991",
-   "SCR_021994",
-   "SCR_021995"
+   {
+    "rrid": "SCR_021994",
+    "label": "Research Histology"
+   }
   ]
  },
  {
@@ -1663,7 +1687,10 @@
    "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/population-health"
   ],
   "rrids": [
-   "SCR_021992"
+   {
+    "rrid": "SCR_021992",
+    "label": "Acknowledge PHSR and the National Institutes of Health Cancer Center Support Grant in their manuscripts, including analyst authorship when relevant. You are welcome to use the following statement: “This research was supported by the Population Health Shared Resource"
+   }
   ]
  },
  {
@@ -1742,7 +1769,10 @@
    "https://medschool.cuanschutz.edu/corefacilities/ms-metabolomics"
   ],
   "rrids": [
-   "SCR_021988"
+   {
+    "rrid": "SCR_021988",
+    "label": "Mass Spectrometry Metabolomics Shared Resource Facility"
+   }
   ]
  },
  {
@@ -1782,7 +1812,10 @@
    "https://medschool.cuanschutz.edu/corefacilities/ms-proteomics"
   ],
   "rrids": [
-   "SCR_021988"
+   {
+    "rrid": "SCR_021988",
+    "label": "ECM Proteomics"
+   }
   ]
  },
  {
@@ -1844,8 +1877,8 @@
    "Location": "School Of Pharmacy: V20-2410"
   },
   "cancer_center": {
-   "status": "none",
-   "cc_shared_resource": null
+   "status": "affiliated",
+   "cc_shared_resource": "Drug Discovery and Development"
   },
   "urls": [
    "https://pharmacy.cuanschutz.edu/drug-discovery/drug-discovery-services/medicinal-chemistry-core-facility"
@@ -1963,7 +1996,10 @@
    "https://medschool.cuanschutz.edu/corefacilities/cryo-em"
   ],
   "rrids": [
-   "SCR_021999"
+   {
+    "rrid": "SCR_021999",
+    "label": "Cryo-EM Structural Biology Shared Resource Facility"
+   }
   ]
  },
  {
@@ -2000,7 +2036,10 @@
    "https://medschool.cuanschutz.edu/corefacilities/nmr"
   ],
   "rrids": [
-   "SCR_021997"
+   {
+    "rrid": "SCR_021997",
+    "label": "NMR Structural Biology Shared Resource Facility"
+   }
   ]
  },
  {
@@ -2041,7 +2080,10 @@
    "https://medschool.cuanschutz.edu/corefacilities/x-ray-crystallography"
   ],
   "rrids": [
-   "SCR_021998"
+   {
+    "rrid": "SCR_021998",
+    "label": "X-ray Crystallography Shared Resource Facility"
+   }
   ]
  }
 ]
