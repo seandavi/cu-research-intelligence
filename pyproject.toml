@@ -59,6 +59,11 @@ lake = [
     "cdsci-lake",
 ]
 
+# Shared Resource catalog MCP server (shared_resources/server.py).
+sr = [
+    "mcp>=2.3.0",
+]
+
 [tool.uv.sources]
 # Not on PyPI yet — resolve from git (uv.lock pins the exact commit). Switch to a
 # plain version spec once it is published to an index.
