@@ -1,0 +1,2089 @@
+[
+ {
+  "id": "rc-78",
+  "name": "Animal Imaging Shared Resource (AISR) at the CU Cancer Center",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=78",
+  "website": "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/animal-imaging",
+  "categories": [
+   "Genomics, Genetics & Molecular Biology",
+   "Biobanking & Specimen Processing"
+  ],
+  "mission": "The major goal of the animal imaging and irradiation program is the establishment of novel imaging and radiation treatment approaches to cancer, inflammation, developmental therapeutics using animal models and imaging endpoints.",
+  "services": "Magnetic Resonance Imaging (MRI), IVIS Imaging, Bioluminescence, Computed Tomography (CT), FDG-PET, focal irradiation, broad irradiation",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Natalie Serkova and David Westerly"
+   },
+   {
+    "role": "Manager",
+    "name": "Tyler Weiskopf"
+   },
+   {
+    "role": "Administrator",
+    "name": "Michaela Montour"
+   }
+  ],
+  "contact": {
+   "Location": "RC1 North: Vivarium, P18-0434, P18-0443\nRC2: P15-1109, P15-1306, P15-1214"
+  },
+  "cancer_center": {
+   "status": "operated",
+   "cc_shared_resource": "Animal Imaging and Irradiation"
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/animal-imaging"
+  ],
+  "rrids": [
+   {
+    "rrid": "SCR_021980",
+    "label": "University of Colorado Cancer Center Animal Imaging Irradiation Shared Resource Core Facility"
+   }
+  ]
+ },
+ {
+  "id": "rc-111",
+  "name": "Anschutz Center for Microbiome Excellence (ACME)",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=111",
+  "website": "https://medschool.cuanschutz.edu/dbmi/discover-dbmi/anschutz-center-for-microbiome-excellence-(acme)",
+  "categories": [
+   "Genomics, Genetics & Molecular Biology"
+  ],
+  "mission": "ACME, in conjunction with the Lozupone Research Lab, provides a myriad of services in molecular microbiology and bacteriology.",
+  "services": "16S rRNA targeted sequencing, Microbiome Data Analysis, Nucleic Acid extraction, Bacterial culture",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Catherine Lozupone"
+   },
+   {
+    "role": "Technical Director",
+    "name": "Nichole Nusbacher"
+   }
+  ],
+  "contact": {
+   "Location": "RC1 N, 8th Floor, Room 8119"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/dbmi/discover-dbmi/anschutz-center-for-microbiome-excellence-(acme)"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-89",
+  "name": "Autoantibody/HLA Core Facility",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=89",
+  "website": "https://medschool.cuanschutz.edu/barbara-davis-center-for-diabetes/service-centers/autoantibody-hla-service-center",
+  "categories": [
+   "Clinical Research Support & Trial Services"
+  ],
+  "mission": "The BDC Autoantibody/HLA Core Facility is a CLIA and CAP certified laboratory and has been designated as a NIH/NIDDK North America Autoantibody/HLA Core Laboratory for two decades offering services to national and international type1 diabetes clinical trials.",
+  "services": null,
+  "other_sections": {
+   "Keywords": "Autoantibodies, HLA, Type 1 diabetes, Celiac disease, Biomarker",
+   "Instrumentation": "MicroBeta, LabsCAN3D"
+  },
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Liping Yu"
+   },
+   {
+    "role": "Administrator",
+    "name": "Taylor Armstrong"
+   },
+   {
+    "role": "Manager",
+    "name": "DongMei Miao"
+   }
+  ],
+  "contact": {
+   "Location": "Barbara Davis Center: M20-4201A-H"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/barbara-davis-center-for-diabetes/service-centers/autoantibody-hla-service-center"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-101",
+  "name": "Biostatistics & Bioinformatics Shared Resource (BBSR) at the CU Cancer Center",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=101",
+  "website": "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/biostatistics-and-bioinformatics",
+  "categories": [
+   "Bioinformatics, Biostatistics & Data Science"
+  ],
+  "mission": "The University of Colorado Cancer Center Biostatistics and Bioinformatics Shared Resource (BBSR) supports cancer-related research and other shared resources by providing biostatistical and bioinformatic expertise and support services for all stages of laboratory-based research projects, experimental therapeutic studies, population sciences research, bioinformatics studies, and clinical trials.",
+  "services": "Biostatistics, Bioinformatics, Grant preparation and Study design, Data analysis, -omics, Clinical trials",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Biostatistics Director",
+    "name": "Dexiang Gao"
+   },
+   {
+    "role": "Biostatistics Manager",
+    "name": "Andrew Nicklawsky"
+   },
+   {
+    "role": "Bioinformatics Director",
+    "name": "James (Jim) Costello"
+   },
+   {
+    "role": "Bioinformatics Manager",
+    "name": "Andrew Goodspeed"
+   },
+   {
+    "role": "Administrator",
+    "name": "Michaela Montour"
+   }
+  ],
+  "contact": {
+   "Location": "Fitzsimons: Q20-N2211, Q20-N2215, Q20-N2227C^02, Q20-N6203D, Q20-N6203E, Q20-W3127^02\nRC1 South: L18-5113^02"
+  },
+  "cancer_center": {
+   "status": "operated",
+   "cc_shared_resource": "Biostatistics and Bioinformatics"
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/biostatistics-and-bioinformatics",
+   "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/biostatistics-and-bioinformatics/biostatistics",
+   "https://medschool.cuanschutz.edu/bioinformaticscore"
+  ],
+  "rrids": [
+   {
+    "rrid": "SCR_021981",
+    "label": "Biostatistics"
+   },
+   {
+    "rrid": "SCR_021983",
+    "label": "Bioinformatics"
+   }
+  ]
+ },
+ {
+  "id": "rc-117",
+  "name": "Brain Imaging Center",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=117",
+  "website": "https://medschool.cuanschutz.edu/psychiatry/research/services/brain-imaging-center",
+  "categories": [
+   "Imaging & Microscopy"
+  ],
+  "mission": "The Brain Imaging Center at the University of Colorado Anschutz houses a research-dedicated, wide-bore MRI scanner equipped with high performance gradient coils a 32-channel head coil, a 20-channel phased-array RF neurovascular coil, a body and spine coil with 32 elements, and flex coils.",
+  "services": "Imaging, wide-bore MRI",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Jason Tregellas"
+   },
+   {
+    "role": "Medical Director",
+    "name": "Nicholas Stence"
+   }
+  ],
+  "contact": {
+   "Location": "12469 East 17th Place, Room 112"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/psychiatry/research/services/brain-imaging-center"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-90",
+  "name": "CCTSI Cardiovascular Bioimaging Core: CTRC Outpatient Clinic",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=90",
+  "website": "https://cctsi.cuanschutz.edu/resources/ctrc/services#ft-cardiovascular-bioimaging-3",
+  "categories": [
+   "Imaging & Microscopy"
+  ],
+  "mission": "Our mission is disease agnostic, and we conduct many mechanistic studies with healthy controls.",
+  "services": "Ultrasound, Cardiac, Vascular, Liver, Fibroscan",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Kerrie Moreau"
+   },
+   {
+    "role": "Administrator",
+    "name": "Tim Lockie"
+   }
+  ],
+  "contact": {
+   "Location": "Anschutz Health Sciences Building (AHSB) 6th Floor - CTRC Outpatient"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://cctsi.cuanschutz.edu/resources/ctrc/services#ft-cardiovascular-bioimaging-3"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-68",
+  "name": "CCTSI Clinical Research Core: Biostatistics, Epidemiology, and Research Design (BERD)",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=68",
+  "website": "https://cctsi.cuanschutz.edu/resources/berd",
+  "categories": [
+   "Bioinformatics, Biostatistics & Data Science"
+  ],
+  "mission": "Innovating research through biostatistics, informatics and data science.",
+  "services": "Grant Development, Data Analysis, Statistical Education, Long/Short-Term Partnerships",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Nichole Carlson"
+   },
+   {
+    "role": "Administrator",
+    "name": "Theresa Jennings"
+   }
+  ],
+  "contact": {
+   "Location": "Fitzsimons: 4th Floor West"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://cctsi.cuanschutz.edu/resources/berd"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-67",
+  "name": "CCTSI Clinical Research Core: CTRC Core Laboratory",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=67",
+  "website": "https://cctsi.cuanschutz.edu/resources/ctrc/services#ft-core-lab-services-1",
+  "categories": [
+   "Biobanking & Specimen Processing",
+   "Clinical Research Support & Trial Services"
+  ],
+  "mission": "Our team supports investigator-initiated studies, including multi-center NIH studies, and industry-initiated protocols. All services are provided as fee-for-service with federally-funded studies receiving subsidized rates.",
+  "services": "Research Laboratory, Analytical Testing, Chemistry Testing, Hormone/Peptide Testing, Cytokine Testing, Immunological Testing, HPLC, ELISA, RIA, COVID Testing, CAP and CLIA Accreditation Lab",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Manager",
+    "name": "Rebecca Baldermann"
+   },
+   {
+    "role": "Administrator",
+    "name": "Tim Lockie"
+   }
+  ],
+  "contact": {
+   "Location": "Anschutz Health Sciences Building (AHSB) 6th Floor, Room 6110"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://cctsi.cuanschutz.edu/resources/ctrc/services#ft-core-lab-services-1"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-70",
+  "name": "CCTSI Clinical Research Core: CTRC Nutrition Services",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=70",
+  "website": "https://cctsi.cuanschutz.edu/resources/ctrc/services#ft-nutrition-services-2",
+  "categories": [
+   "Clinical Research Support & Trial Services"
+  ],
+  "mission": "The Nutrition Core consists of scientists, registered dietitians, and food service professionals with extensive experience in nutrition and metabolism research.",
+  "services": "Nutrition, Dietary intake, Metabolic meals, Diet design, Measurement of habitual dietary intake",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Janine Higgins"
+   },
+   {
+    "role": "Manager",
+    "name": "Tyson Marden"
+   },
+   {
+    "role": "Administrator",
+    "name": "Tim Lockie"
+   }
+  ],
+  "contact": {
+   "Location": "Kitchen in AHWC: 1st floor; Office/Clinic in AHSB: Room 6023"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://cctsi.cuanschutz.edu/resources/ctrc/services#ft-nutrition-services-2"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-57",
+  "name": "Cell Technologies Shared Resource (CTSR)",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=57",
+  "website": "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/cell-technologies",
+  "categories": [
+   "Flow Cytometry, Cell Analysis & Immunology"
+  ],
+  "mission": "The Cell Technologies Shared Resource, formerly the Protein Production, Monoclonal Antibody, Tissue Culture Shared Resource, supports basic and translational research at CU Cancer Center Members with a variety of services.",
+  "services": "Hybridoma/Monoclonal antibody, Fetal calf serum, Cell lines, Protein expression, IncuCyte",
+  "other_sections": {
+   "Instrumentation": "Cell Technologies Core - Incucyte, FPLC"
+  },
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Peter Dempsey"
+   },
+   {
+    "role": "Manager",
+    "name": "Anh Le"
+   },
+   {
+    "role": "Manager",
+    "name": "Sean McGrath"
+   }
+  ],
+  "contact": {
+   "Location": "RC1 South: L18-5404B"
+  },
+  "cancer_center": {
+   "status": "operated",
+   "cc_shared_resource": "Cell Technologies"
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/cell-technologies"
+  ],
+  "rrids": [
+   {
+    "rrid": "SCR_021982",
+    "label": "Cell Technologies"
+   }
+  ]
+ },
+ {
+  "id": "rc-77",
+  "name": "Center for Innovative Design and Analysis (CIDA)",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=77",
+  "website": "https://coloradosph.cuanschutz.edu/research-and-practice/centers-programs/cida",
+  "categories": [
+   "Bioinformatics, Biostatistics & Data Science"
+  ],
+  "mission": "The Center for Innovative Design and Analysis (CIDA) offers comprehensive collaboration from study design to statistical and data science analytics.",
+  "services": "Data Analysis, Grant Development and Study Design, Data Science, Biostatistics, Long/Short-Term Partnerships",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Nichole Carlson (CSPH)"
+   },
+   {
+    "role": "Consulting Center Manager",
+    "name": "Camille Hochheimer"
+   },
+   {
+    "role": "Administrator",
+    "name": "Theresa Jennings"
+   }
+  ],
+  "contact": {
+   "Location": "Fitzsimons: 4th Floor West"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://coloradosph.cuanschutz.edu/research-and-practice/centers-programs/cida"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-69",
+  "name": "Clinical Research Support Team (CReST), Office of Clinical Trials",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=69",
+  "website": "https://cctsi.cuanschutz.edu/resources/crest",
+  "categories": [
+   "Clinical Research Support & Trial Services"
+  ],
+  "mission": "CReST is a team of experienced study coordinators, regulatory, and administrative staff available to assist with clinical research study start-up, implementation, and closeout.",
+  "services": "Clinical Coordinators & Coordination, Clinical Monitoring, IRB & Regulatory Assistance, Study Startup & Administration Help, OnCore Submission & Signoff Help, Sponsor Invoicing, Invoice Payments",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Program Director",
+    "name": "Erin McDonagh"
+   }
+  ],
+  "contact": {
+   "Location": "Fitzsimons Building, WG109"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://cctsi.cuanschutz.edu/resources/crest"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-116",
+  "name": "Colorado Center for Personalized Medicine: Access to Biobank Committee (ABC)",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=116",
+  "website": "https://medschool.cuanschutz.edu/cobiobank/investigators-industry-partners/resources",
+  "categories": [
+   "Genomics, Genetics & Molecular Biology",
+   "Bioinformatics, Biostatistics & Data Science"
+  ],
+  "mission": "Managed by CCPM, the CCPM biobank research study contains genetic information, biospecimens and clinical data from consenting participants across the UCHealth system. To facilitate the broad access to investigators, while ensuring appropriate use of research study resources, CCPM has created the Access to Biobank Committee (ABC). ABC approval is required to access biobank resources for all investigator-initiated research requests.",
+  "services": null,
+  "other_sections": {
+   "Keywords": "Data analysis, clinical operations and education"
+  },
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Casey Green, PhD"
+   },
+   {
+    "role": "Administrator",
+    "name": "Emily Casteel"
+   }
+  ],
+  "contact": {
+   "Location": "AHSB P12-7000"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/cobiobank/investigators-industry-partners/resources"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-2",
+  "name": "Diabetes Research Center: Cell and Tissue Analysis (CTA) Core",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=2",
+  "website": "https://medschool.cuanschutz.edu/diabetes-research-center/diabetes-research-center/drc-cores--draft/cell-and-tissue-analysis",
+  "categories": [
+   "Imaging & Microscopy"
+  ],
+  "mission": "The Cell and Tissue Analysis Core provides diabetes researchers at the University of Colorado with a unified means to access and effectively use state-of-the art microscopy and mass cytometry systems to drive innovative research.",
+  "services": "Islet isolation/function, Cytometry, Microscopy, Sanger sequencing, STR profiling",
+  "other_sections": {
+   "Instrumentation": "Cytek cytometer (2), Biorad Cell Sorter, Leica 2 photon microscope, Zeiss confocal"
+  },
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Lori Sussel"
+   },
+   {
+    "role": "Director",
+    "name": "Richard Benninger"
+   },
+   {
+    "role": "Manager",
+    "name": "Scott Beard"
+   },
+   {
+    "role": "Administrator",
+    "name": "Clara Tang"
+   }
+  ],
+  "contact": {
+   "Location": "Barbara Davis Center: M20-4207 and M20-4209"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/diabetes-research-center/diabetes-research-center/drc-cores--draft/cell-and-tissue-analysis"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-103",
+  "name": "Division of Allergy and Clinical Immunology Flow Core",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=103",
+  "website": "https://medschool.cuanschutz.edu/pulmonary/flow-core",
+  "categories": [
+   "Imaging & Microscopy"
+  ],
+  "mission": "Our Mission is to integrate the highest quality laboratory services and instrumentation with our scholarly mission to contribute to the science of and education about flow cytometry and cellular immunology.",
+  "services": "Flow Cytometry, Cellular Immunology, Cell Analysis and Sorting, Monoclonal Antibody Panel Design, Data Analysis",
+  "other_sections": {
+   "Instrumentation": "FACSARIA Fusion, Fotessa, Celesta, LSRII, FACSCanto"
+  },
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Brent Palmer"
+   },
+   {
+    "role": "Technical Director",
+    "name": "Charles Preston Neff"
+   },
+   {
+    "role": "Manager",
+    "name": "Dillon Flebbe"
+   },
+   {
+    "role": "Administrator",
+    "name": "Marc Steinman"
+   }
+  ],
+  "contact": {
+   "Location": "RC2, 10th Floor, Room 10231 and 10232"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/pulmonary/flow-core"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-91",
+  "name": "Drug Discovery and Development Shared Resource (D3SR) at the CU Cancer Center",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=91",
+  "website": "https://pharmacy.cuanschutz.edu/drug-discovery/drug-discovery-services",
+  "categories": [
+   "Chemical, Structural, and Analytical Sciences"
+  ],
+  "mission": "The mission of the University of Colorado Anschutz Medical Campus (CU AMC) Drug Discovery and Development Shared Resource (D3SR) is to provide expertise and infrastructure to facilitate drug discovery at different stages of the development pipeline, including assay development and validation, high-throughput screening (HTS) and image-based high-content screening (HCS) discovery, hit-to-lead validation and optimization, and in vitro and in vivo pharmacology including pharmacokinetics (PK) and pharmacodynamics (PD) as well as toxicology",
+  "services": "Drug discovery, Pharmacokinetic and pharmacodynamic modeling, High throughput and high content sequencing, Compound libraries, Metabolism, Drug transporter studies",
+  "other_sections": {
+   "Instrumentation": "Fully automated system (pFlex), Envision Plate Reader, Janus Robotic Liquid Handler, Phenix High Content Imager, FlexDrop Drug Dispenser, Tecan Drug Printer"
+  },
+  "staff": [
+   {
+    "role": "Director, Arm 1",
+    "name": "Dan LaBarbera (Drug Discovery and Hit-to-lead Drug Development)"
+   },
+   {
+    "role": "Director, Arm 2",
+    "name": "Dan Gustafson (In Vivo Pharmacology)"
+   },
+   {
+    "role": "High-throughput Screening Manager",
+    "name": "Qiong Zhou"
+   },
+   {
+    "role": "Administrator",
+    "name": "Michaela Montour"
+   }
+  ],
+  "contact": {
+   "Location": "School of Pharmacy Building, V20-2210"
+  },
+  "cancer_center": {
+   "status": "operated",
+   "cc_shared_resource": "Drug Discovery and Development"
+  },
+  "urls": [
+   "https://pharmacy.cuanschutz.edu/drug-discovery/drug-discovery-services",
+   "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/drug-discovery-and-development",
+   "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/drug-discovery-and-development/pharmacology"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-104",
+  "name": "Electron Microscopy Core Facility",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=104",
+  "website": "https://medschool.cuanschutz.edu/cell-and-developmental-biology/core-facilities",
+  "categories": [
+   "Imaging & Microscopy"
+  ],
+  "mission": "The Electron Microscopy Core Facility at the University of Colorado School of Medicine is a multi-user/service facility that provides biological-biomedical researchers with instrumentation and image analysis on a recharge basis.",
+  "services": "Electron microscopy, Project consultation, Sample preparation, Sample analysis, Training",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Anza Darehshouri"
+   },
+   {
+    "role": "Administrator",
+    "name": "Kate Beatty"
+   }
+  ],
+  "contact": {
+   "Location": "RC1 South 1207"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/cell-and-developmental-biology/core-facilities"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-1",
+  "name": "Flow Cytometry Shared Resource at the CU Cancer Center",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=1",
+  "website": "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/flow-cytometry",
+  "categories": [
+   "Flow Cytometry, Cell Analysis & Immunology"
+  ],
+  "mission": "The University of Colorado Flow Cytometry Shared Resource (FCSR) at the Cancer Center is committed to providing quality state-of-the-art cytometry services to the Anschutz Medical campus and surrounding educational and biotechnology community.",
+  "services": "Flow cytometry, Cell sorting, CyTOF, Spectral flow cytometry, Mass cytometry",
+  "other_sections": {
+   "Instrumentation": "Beckman Coulter MoFlo Astrios, MoFlo XDP Flex, Sony MA900, Miltenyi Biotec Tyto, BD Fortessa, Cytek Aurora, Cytek Northern Lights, Agilent Novocyte Penteon, Propel Yeti, BioRad ZE5, Gallios 561, CyTOF XT, Vi-CELL BLU, Antibody bank, FlowJo, FCS Express, Cell Engine, Kaluza, ModFit, Astrolabe"
+  },
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Eric Clambey"
+   },
+   {
+    "role": "Manager",
+    "name": "Christine Childs"
+   },
+   {
+    "role": "Administrator",
+    "name": "Michaela Montour"
+   }
+  ],
+  "contact": {
+   "Location": "RC1 South: L18-4112, L18-4204, L18-4208, L18-4215, L18-4402G and RC1 North: P18-8207"
+  },
+  "cancer_center": {
+   "status": "operated",
+   "cc_shared_resource": "Flow Cytometry"
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/flow-cytometry"
+  ],
+  "rrids": [
+   {
+    "rrid": "SCR_022035",
+    "label": "Flow Cytometry"
+   }
+  ]
+ },
+ {
+  "id": "rc-81",
+  "name": "Functional Genomics Shared Resource (FGSR) at the CU Cancer Center",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=81",
+  "website": "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/functional-genomics",
+  "categories": [
+   "Genomics, Genetics & Molecular Biology"
+  ],
+  "mission": "The mission of the FGSR is to catalyze discoveries that will positively impact patient lives and we acheive this by 1) Facilitating access to tools to investigate gene function on a genome-wide scale, 2) Providing protocols and expertise for the use of these tools, and 3) Serving as a forum for scientific exchange and nurturing collaboration in the field of functional genomics.",
+  "services": "shRNA, CRISPR, Plasmid, Genetic Screen, Cell-Engineering",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Molishree Joshi"
+   },
+   {
+    "role": "Administrator",
+    "name": "Michaela Montour"
+   }
+  ],
+  "contact": {
+   "Location": "RC1 North: P18-6222, P18-6223"
+  },
+  "cancer_center": {
+   "status": "operated",
+   "cc_shared_resource": "Functional Genomics"
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/functional-genomics"
+  ],
+  "rrids": [
+   {
+    "rrid": "SCR_021987",
+    "label": "Functional Genomics Shared Resource"
+   }
+  ]
+ },
+ {
+  "id": "rc-108",
+  "name": "Gates Institute: Histology (Morphology & Phenotyping) Core",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=108",
+  "website": "https://medschool.cuanschutz.edu/gates-center-for-regenerative-medicine/core-facilities/histology-core",
+  "categories": [
+   "Histology, Pathology & Tissue Processing"
+  ],
+  "mission": "The Histology Core provides investigators and their research teams with the tools, knowledge, and technical expertise needed to process and analyze their tissue samples.",
+  "services": "Histology, Tissue grossing, Embedding, Paraffin Processing, Sectioning (paraffin/OCT), Automated Immunohistochemistry & Immunofluorescence",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Igor Kogut"
+   },
+   {
+    "role": "Manager",
+    "name": "Laura Hoaglin"
+   },
+   {
+    "role": "Administrator",
+    "name": "Carmen Garcia"
+   }
+  ],
+  "contact": {
+   "Location": "P15-4430A"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/gates-center-for-regenerative-medicine/core-facilities/histology-core"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-109",
+  "name": "Gates Institute: Stem Cell Biobanking & Disease Modeling Core (SCB&DM)",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=109",
+  "website": "https://medschool.cuanschutz.edu/gates-center-for-regenerative-medicine/core-facilities/stem-cell-biobank-and-disease-modeling-core",
+  "categories": [
+   "Biobanking & Specimen Processing"
+  ],
+  "mission": "The Stem Cell Biobank and Disease Modeling Core (SCB&DM core) offers complete services related to the production of high quality human induced pluripotent stem cells (iPSCs) from patient-derived somatic cells and genetic engineering of iPSCs.",
+  "services": "Cell Reprogramming and iPSC Characterization, Gene editing of iPSCs, Production of modified mRNA, Biobanking",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Ganna Bilousova"
+   },
+   {
+    "role": "Director",
+    "name": "Igor Kogut"
+   },
+   {
+    "role": "Manager",
+    "name": "Michael Ferreyros"
+   },
+   {
+    "role": "Administrator",
+    "name": "Carmen Garcia"
+   }
+  ],
+  "contact": {
+   "Location": "P15-4410A"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/gates-center-for-regenerative-medicine/core-facilities/stem-cell-biobank-and-disease-modeling-core"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-36",
+  "name": "Genetically Engineered Murine Models (GEMM) Core",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=36",
+  "website": "https://medschool.cuanschutz.edu/immunology-and-microbiology/services/gemm-core",
+  "categories": [
+   "Animal Models, Vivarium & Preclinical Services"
+  ],
+  "mission": "GEMM provides full-service mouse genetic engineering support to researchers. We will help you select the best model for your research program, design and build any constructs and reagents, and produce live mouse models.",
+  "services": "Genetically engineered models, including classic gain of function alleles as well as CRISPR/Cas9 mediated knockins, knockouts, conditional knockouts, rederivation and cryopreservation",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Jennifer Matsuda"
+   },
+   {
+    "role": "Administrator",
+    "name": "Tara Arterburn"
+   }
+  ],
+  "contact": {
+   "Location": "Anschutz Medical Campus, RC1N, 8th floor"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/immunology-and-microbiology/services/gemm-core"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-82",
+  "name": "Genomics and Microarray Shared Resource (GSR) at the CU Cancer Center",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=82",
+  "website": "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/genomics",
+  "categories": [
+   "Genomics, Genetics & Molecular Biology"
+  ],
+  "mission": "The Genomics Shared Resource provides genomic technologies and services to researchers and clinicians at the University of Colorado and to external academic and industry scientists throughout the U.S and internationally.",
+  "services": "Next Generation Sequencing; Single Cell Sequencing; Spatial Transcriptomics; Microarray; Experimental Consultation",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Bifeng Gao"
+   },
+   {
+    "role": "Manager",
+    "name": "Nicole Manning"
+   },
+   {
+    "role": "Administrator",
+    "name": "Michaela Montour"
+   }
+  ],
+  "contact": {
+   "Location": "RC2: P15-9400"
+  },
+  "cancer_center": {
+   "status": "operated",
+   "cc_shared_resource": "Genomics"
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/genomics"
+  ],
+  "rrids": [
+   {
+    "rrid": "SCR_021984",
+    "label": "Genomics Shared Resource"
+   }
+  ]
+ },
+ {
+  "id": "rc-75",
+  "name": "Gnotobiotic Core",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=75",
+  "website": "https://medschool.cuanschutz.edu/immunology-and-microbiology/services/gnotobiotic-core",
+  "categories": [
+   "Animal Models, Vivarium & Preclinical Services"
+  ],
+  "mission": "The University of Colorado Anschutz Gnotobiotic Core provides investigators germ free (axenic/sterile) and gnotobiotic (flora-defined) mice.",
+  "services": "Germ free, Gnotobiotic, Microbiome",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Jordi Lanis"
+   },
+   {
+    "role": "Technician",
+    "name": "Kaitlyn Cox"
+   }
+  ],
+  "contact": {
+   "Location": "Vivarium"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/immunology-and-microbiology/services/gnotobiotic-core"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-114",
+  "name": "Health Data Compass",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=114",
+  "website": "https://research.cuanschutz.edu/healthdatacompass",
+  "categories": [
+   "Bioinformatics, Biostatistics & Data Science",
+   "Clinical Research Support & Trial Services",
+   "Engineering"
+  ],
+  "mission": "Health Data Compass provides a comprehensive data integration platform that supports health research by providing secure access to clinical, operational, and other health-related data. Our services include data delivery, data analytics, and warehousing services while ensuring compliance with HIPAA standards.",
+  "services": "Clinical Data, Informatics, Data Science, Genomics, Clinical Data Warehouse",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Casey Green, PhD"
+   },
+   {
+    "role": "Director of Operations",
+    "name": "Sarah Ayala"
+   }
+  ],
+  "contact": {
+   "Location": "AHSB P12-3285"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://research.cuanschutz.edu/healthdatacompass"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-19",
+  "name": "HI3 Cores: Human Immune Monitoring Shared Resource (HIMSR)",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=19",
+  "website": "https://medschool.cuanschutz.edu/immunology-immunotherapy/himsr",
+  "categories": [
+   "Imaging & Microscopy",
+   "Flow Cytometry, Cell Analysis & Immunology",
+   "Genomics, Genetics & Molecular Biology",
+   "Proteomics, Metabolomics & Mass Spectrometry",
+   "Histology, Pathology & Tissue Processing",
+   "Biobanking & Specimen Processing",
+   "Education, Training & Consultation Services"
+  ],
+  "mission": "We facilitate clinical and translational studies by dissecting immune-based mechanisms with diagnostic and therapeutic applications.",
+  "services": "Immunotherapy, Immunology, Sample processing of clinical sample, Cytokines, Cytof, Mass cytometry, Flow cytometry, Imaging, Immunohistochemistry, IHC, Immunofluorescence, ELISA, Multiplex, MIBI, MSD (mesoscale discovery), Cytech, Polaris, Vectra, Phenotyping, inform, Flowjo, Blood Samples, PBMC, Plasma, Serum, Smart Tube Technology, Lymphocytes, Tissue Microscopy, Biomarker",
+  "other_sections": {
+   "Instrumentation": "Akoya PhenoImager HT, 10x Genomics Xenium, Spatial transcriptomics, Spatial proteomics, Multi-omics, Histology, RNAscope"
+  },
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Jill Slansky"
+   },
+   {
+    "role": "Assistant Director",
+    "name": "Kimberly Jordan"
+   },
+   {
+    "role": "Administrator",
+    "name": "Tara Arteburn"
+   }
+  ],
+  "contact": {
+   "Location": "RC1 North: P18-8113, P18-8403, P18-8202, P18-8212, P18-8206"
+  },
+  "cancer_center": {
+   "status": "affiliated",
+   "cc_shared_resource": "Human Immunology and Immunotherapy Initiative (HI3)"
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/immunology-immunotherapy/himsr"
+  ],
+  "rrids": [
+   {
+    "rrid": "SCR_021985",
+    "label": "Please acknowledge the Human Immune Monitoring Shared Resource"
+   }
+  ]
+ },
+ {
+  "id": "rc-20",
+  "name": "HI3 Cores: Pre-clinical Human Immune System Mice Share Resource (PHISM)",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=20",
+  "website": "https://medschool.cuanschutz.edu/immunology-immunotherapy/phism",
+  "categories": [
+   "Flow Cytometry, Cell Analysis & Immunology",
+   "Animal Models, Vivarium & Preclinical Services"
+  ],
+  "mission": "PHISM provides this key component with the production, distribution and/or analysis of Human Immune System mice.",
+  "services": null,
+  "other_sections": {
+   "Keywords": "Humanized, Mice, Immunotherapy, In-Vivo, Pre-Clinical"
+  },
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Roberta Pelanda"
+   },
+   {
+    "role": "Co-Director",
+    "name": "Julie Lang"
+   }
+  ],
+  "contact": {
+   "Location": "RC1 North: P18-8404G and P18-8132"
+  },
+  "cancer_center": {
+   "status": "affiliated",
+   "cc_shared_resource": "Human Immunology and Immunotherapy Initiative (HI3)"
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/immunology-immunotherapy/phism"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-112",
+  "name": "Inworks 3D Printing Core",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=112",
+  "website": "https://engineering.ucdenver.edu/BME/outreach/3d-printing-services",
+  "categories": [
+   "Engineering"
+  ],
+  "mission": null,
+  "services": "Fabrication, prototyping, 3D printing",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Kristyn Masters"
+   },
+   {
+    "role": "Manager",
+    "name": "Stephanie Lorelli"
+   }
+  ],
+  "contact": {
+   "Location": "Strauss Library, 2nd Floor"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://engineering.ucdenver.edu/BME/outreach/3d-printing-services"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-102",
+  "name": "Islet Preparation Core at the Barbara Davis Center",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=102",
+  "website": "https://medschool.cuanschutz.edu/barbara-davis-center-for-diabetes/service-centers/islet-service-center",
+  "categories": [
+   "Biobanking & Specimen Processing"
+  ],
+  "mission": "The Cell and Tissue Analysis Core provides diabetes researchers at the University of Colorado with a unified means to access and effectively use state-of-the art microscopy and mass cytometry systems to drive innovative research.",
+  "services": null,
+  "other_sections": {
+   "Keywords": "Pancreatic Islets, Rodent Islet Isolation, Islet / Tissue Transplantation (kidney capsule), Pancreas Inflation Training, Human Islet Distribution"
+  },
+  "staff": [
+   {
+    "role": "Manager",
+    "name": "Scott Beard"
+   }
+  ],
+  "contact": {
+   "Location": "BDC, 4th Floor, Room 4209"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/barbara-davis-center-for-diabetes/service-centers/islet-service-center"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-115",
+  "name": "Mouse Genetics Core Facility (Transgenics)",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=115",
+  "website": "https://www.nationaljewish.org/science-research/core-laboratories/pathology-electron-microscopy",
+  "categories": [
+   "Animal Models, Vivarium & Preclinical Services"
+  ],
+  "mission": "The Pathology Laboratory is a Morphology Core Facility, which provides histopathological and immunocytochemical support for clinicians and research investigators at National Jewish Health.",
+  "services": "Transgenic, Knockout, CRISPR/Cas9, Rederivation, Cryopreservation",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Jennifer Matsuda"
+   },
+   {
+    "role": "Administrator",
+    "name": "Bernadine Sena"
+   }
+  ],
+  "contact": {
+   "Location": "National Jewish Hospital"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://www.nationaljewish.org/science-research/core-laboratories/pathology-electron-microscopy"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-37",
+  "name": "Neurotechnology Center (NTC): Advanced Light Microscopy Core (ALMC)",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=37",
+  "website": "https://medschool.cuanschutz.edu/neurotechnologycenter/Cores/advanced-light-microscopy",
+  "categories": [
+   "Imaging & Microscopy"
+  ],
+  "mission": "The Advanced Light Microscopy Core (ALMC) is a user facility that serves the Anschutz Medical Campus scientific community by offering a wide variety of microscopy imaging techniques, from confocal imaging to super-resolution microscopy, to whole organ cleared tissue imaging.",
+  "services": "Imaging, Fluorescence, Confocal microscopy, Super-resolution microscopy",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Richard Benninger"
+   },
+   {
+    "role": "Manager",
+    "name": "Radu Moldovan"
+   },
+   {
+    "role": "Administrator",
+    "name": "Paula Robinson"
+   }
+  ],
+  "contact": {
+   "Location": "Currently:\nRC1 North: 7th Floor and 8th Floor\nRC2: 7th Floor RC1 South: 11th Floor\nFall 2021:\nRC1 North: 1st Floor\nRC2: 7th Floor\nRC1 South: 11th Floor"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/neurotechnologycenter/Cores/advanced-light-microscopy"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-38",
+  "name": "Neurotechnology Center (NTC): Animal Behavior Core",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=38",
+  "website": "https://medschool.cuanschutz.edu/neurotechnologycenter/Cores/animal-behavior",
+  "categories": [
+   "Animal Models, Vivarium & Preclinical Services",
+   "Education, Training & Consultation Services"
+  ],
+  "mission": "The Animal Behavior Core provides investigators with access to high-quality behavioral testing equipment for mice and rats as well as consultation in all steps (from planning to publishing) of behavioral studies.",
+  "services": null,
+  "other_sections": {
+   "Keywords": "Rodent Behavior Testing; Animal models; Cognition, learning, and memory; Stress, anxiety, and depression; Sensory and motor function;\nBehavioral phenotyping"
+  },
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Michael Mesches"
+   },
+   {
+    "role": "Manager",
+    "name": "Nicolas Busquet"
+   },
+   {
+    "role": "Administrator",
+    "name": "Paula Robinson"
+   }
+  ],
+  "contact": {
+   "Location": "RC1 North, R2, AHSB: Vivarium"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/neurotechnologycenter/Cores/animal-behavior"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-39",
+  "name": "Neurotechnology Center (NTC): In Vivo Neurophysiology (EEG)",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=39",
+  "website": "https://medschool.cuanschutz.edu/neurotechnologycenter/Cores/in-vivo-neurophysiology-(eeg)",
+  "categories": [
+   "Animal Models, Vivarium & Preclinical Services",
+   "Education, Training & Consultation Services"
+  ],
+  "mission": "The In vivo neurophysiology (EEG) core provides equipment, facilities, consultation, and technical expertise for carrying out in vivo neurophysiology experiments such as continuous (24/7) rodent behavioral (video) and neurophysiological/EEG monitoring and stereotaxic guided brain surgery.",
+  "services": "EEG, EMG recording, Sleep architecture, Stereotactic surgery, Electrode manufacture and implantation, Rodent in vivo neurophysiology",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Michael Mesches"
+   },
+   {
+    "role": "Administrator",
+    "name": "Paula Robinson"
+   }
+  ],
+  "contact": {
+   "Location": "AHSB: Vivarium"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/neurotechnologycenter/Cores/in-vivo-neurophysiology-(eeg)"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-53",
+  "name": "Neurotechnology Center (NTC): Machine Shop",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=53",
+  "website": "https://medschool.cuanschutz.edu/neurotechnologycenter/Cores/machine-shop",
+  "categories": [
+   "Engineering"
+  ],
+  "mission": "The shop's equipment and staff are there to meet the custom ​design and machining needs of​ the faculty, staff and students of the UC Denver-Anschutz Medical Campus.",
+  "services": "Experimental device design. Machining, Prototyping, Fabrication, Maintenance and repair of laboratory equipment",
+  "other_sections": {
+   "Instrumentation": "- Manual Milling Machines (One with Digital Readout)\n- Full 3-Axis Automation CNC Milling Machine\n- Laser Cutter / Engraver\n- Large-Format Dual-Head FFF 3D Printer\n- Metal Lathes (One high-precision)?\n- Wood / Metal-Cutting Band Saws\n- Table Saw\n- Panel Saw\n- Precision Surface Grinder\n- Drill Press\n- 12\" disk sander, 6\" belt sander\n- Shearing, Bending, Pressing Equipment\n- Extensive Tooling & Precision Measuring Devices"
+  },
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Gidon Felsen"
+   },
+   {
+    "role": "Administrator",
+    "name": "Paula Robinson"
+   },
+   {
+    "role": "Manager",
+    "name": "Ryan Mettetal"
+   }
+  ],
+  "contact": {
+   "Location": "Fitzsimons: Q20-NG003 and Q20-NG003B"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/neurotechnologycenter/Cores/machine-shop"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-54",
+  "name": "Neurotechnology Center (NTC): Optogenetics & Neural Engineering Core (ONE)",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=54",
+  "website": "https://optogeneticsandneuralengineeringcore.gitlab.io/ONECoreSite/",
+  "categories": [
+   "Engineering"
+  ],
+  "mission": "Our mission is to support neuroscience and other biomedical research by making engineering resources available and accessible to the research community.",
+  "services": "Optics, Electronics, Custom engineering, 3D printing and design, Neural data analysis",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Gidon Felsen"
+   },
+   {
+    "role": "Manager",
+    "name": "Andrew Scallon"
+   },
+   {
+    "role": "Administrator",
+    "name": "Paula Robinson"
+   }
+  ],
+  "contact": {
+   "Location": "RC1 North: P18-7113 and P18-7401L"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://optogeneticsandneuralengineeringcore.gitlab.io/ONECoreSite/"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-55",
+  "name": "Neurotechnology Center (NTC): The Innovation and Design for Experimentation and Analysis (IDEA) Core",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=55",
+  "website": "https://medschool.cuanschutz.edu/neurotechnologycenter/Cores/IdeaCore",
+  "categories": [
+   "Bioinformatics, Biostatistics & Data Science"
+  ],
+  "mission": "The Innovation and Design for Experimentation and Analysis Core specializes in the design and implementation of large-scale, integrated systems for acquiring and analyzing neuroscience data",
+  "services": "Engineering, Neuroscience, Data Analysis, Instrument Design, Animal Behavior",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Gidon Felsen"
+   },
+   {
+    "role": "Manager",
+    "name": "Ryan Williamson"
+   }
+  ],
+  "contact": {
+   "Location": "RC1 North: P18-7107"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/neurotechnologycenter/Cores/IdeaCore"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-60",
+  "name": "Nutrition Obesity Research Center (NORC): Clinical Intervention and Translation (CIT) Core",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=60",
+  "website": "https://medschool.cuanschutz.edu/cunorc/research-cores/energy-balance-assessment-core",
+  "categories": [
+   "Chemical, Structural, and Analytical Sciences"
+  ],
+  "mission": "This core provides a clinical infrastructure and expertise for studies of weight loss, weight loss maintenance and behavioral interventions, which makes substantial contributions to the scientific underpinnings to the national agenda to address the problem of obesity.",
+  "services": null,
+  "other_sections": {
+   "Keywords": "Weight loss, Diet, Nutrition, Food intake, Appetite regulation"
+  },
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Janine Higgins"
+   }
+  ],
+  "contact": {
+   "Location": "Anschutz Health and Wellness Center"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/cunorc/research-cores/energy-balance-assessment-core"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-58",
+  "name": "Nutrition Obesity Research Center (NORC): Energy Balance Assessment (EBA) Core",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=58",
+  "website": "https://medschool.cuanschutz.edu/cunorc/research-cores/energy-balance-assessment-core",
+  "categories": [
+   "Imaging & Microscopy",
+   "Clinical Research Support & Trial Services",
+   "Education, Training & Consultation Services"
+  ],
+  "mission": "The EBA Core provides support for the measurement of components of energy balance (e.g., energy expenditure and intake) and for assessing consequences of alterations in energy balance (e.g., body composition, substrate oxidation).",
+  "services": null,
+  "other_sections": {
+   "Keywords": "Body composition, Energy expenditure, Resting metabolic rate, Physical activity, Exercise",
+   "Instrumentation": "High-Resolution peripheral Quantitative Computed Tomography imaging device (HR-pQCT)"
+  },
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Wendy Kohrt"
+   },
+   {
+    "role": "Associate Director",
+    "name": "Edward Melanson"
+   },
+   {
+    "role": "Associate Director",
+    "name": "Paul MacLean"
+   }
+  ],
+  "contact": {
+   "Location": "RC1 North: P18-5402, F, G, J, L, K, M, P18-5207, P18-5208\nLeprino Building: 3rd Floor"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/cunorc/research-cores/energy-balance-assessment-core"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-59",
+  "name": "Nutrition Obesity Research Center (NORC): Molecular and Cellular Analytical (MCA) Core",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=59",
+  "website": "https://medschool.cuanschutz.edu/cunorc/research-cores/molecular-and-cellular-analytical-core",
+  "categories": [
+   "Chemical, Structural, and Analytical Sciences"
+  ],
+  "mission": "The overall aim of the Molecular and Cellular Analytical (MCA) core is to support the investigation of human and non-human metabolism from a cellular/molecular perspective.",
+  "services": null,
+  "other_sections": {
+   "Keywords": "Lipidomic, Mass Spectrometry, Mitochondrial Function, RNAseq"
+  },
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Bryan Bergman"
+   },
+   {
+    "role": "Associate Director",
+    "name": "Kartik Shankar"
+   },
+   {
+    "role": "Managing Director",
+    "name": "Matthew Jackman"
+   }
+  ],
+  "contact": {
+   "Location": "RC2: 5th Floor\nRC1 South: L18-6207 and L18-7403E"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/cunorc/research-cores/molecular-and-cellular-analytical-core"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-88",
+  "name": "OLAR (Office of Laboratory Animal Resources)",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=88",
+  "website": "https://research.cuanschutz.edu/olar",
+  "categories": [
+   "Animal Models, Vivarium & Preclinical Services"
+  ],
+  "mission": "The mission of the Office of Laboratory Animal Resources is the advancement of innovative medical research by utilizing leading edge technology and a compassionate, knowledgeable staff who provide quality care for and enhance the lives of animal research models.",
+  "services": "Animals, Husbandry, Veterinary Care, Breeding, Surgery, Comparative Clinical Pathology, Necropsy Services, Technical Services/Investigator Support, IACUC Protocol Consultation and Planning, Training -- Handling, Experimental Procedures",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Jori Leszczynski"
+   },
+   {
+    "role": "Administrator",
+    "name": "Carolyn Russell"
+   }
+  ],
+  "contact": {
+   "Location": "RC1 North: Vivarium\nRC2: Vivarium\nFall 2021: AHSB Basement BDC, CU Denver Science Building basement, Denver Health, and Perinatal Research"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://research.cuanschutz.edu/olar"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-105",
+  "name": "Organoid and Tissue Modeling Shared Resource (OTMSR)",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=105",
+  "website": "https://medschool.cuanschutz.edu/pediatrics/sections/developmental-biology/organoid-tissue-modeling-shared-resource",
+  "categories": [
+   "Animal Models, Vivarium & Preclinical Services"
+  ],
+  "mission": "The Organoid and Tissue Modeling Shared Resource (OTMSR) is an institutional, fee-for-service core facility supporting advanced organoid technologies on campus.",
+  "services": "Adult- and iPSC-derived 3D organoid models (human & mouse), conditioned media, matrices and reagents for 3D culture, gene editing (point mutations and fluorescent knock-in), organoid assays and imaging, biobanking",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Peter Dempsey"
+   },
+   {
+    "role": "Manager",
+    "name": "P. Sean McGrath"
+   },
+   {
+    "role": "Administrator",
+    "name": "Robert Murchison"
+   }
+  ],
+  "contact": {
+   "Location": "Barbara Davis Center, 3rd Floor, Room(s) M20-3202P, 3205, 3203"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/pediatrics/sections/developmental-biology/organoid-tissue-modeling-shared-resource"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-106",
+  "name": "Pathology Shared Resource (PSR) at the CU Cancer Center - Cytogenetics",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=106",
+  "website": "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/pathology",
+  "categories": [
+   "Genomics, Genetics & Molecular Biology"
+  ],
+  "mission": "The University of Colorado Cancer Center Molecular Pathology Shared Resource, in collaboration with Colorado Genetics Lab, provides cytogenetic and cytogenomic research services.",
+  "services": "Chromosome/Karyotype Analysis, Fluorescence in situ Hybridization (FISH), Chromosomal Microarray (CMA)",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Liming Bao"
+   },
+   {
+    "role": "Manager",
+    "name": "Mary Haag"
+   },
+   {
+    "role": "Administrator",
+    "name": "Michaela Montour"
+   }
+  ],
+  "contact": {
+   "Location": "Biosciences 2, Suite 400"
+  },
+  "cancer_center": {
+   "status": "operated",
+   "cc_shared_resource": "Pathology"
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/pathology",
+   "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/pathology-shared-resource"
+  ],
+  "rrids": [
+   {
+    "rrid": "SCR_021991",
+    "label": "Cytogenetics"
+   }
+  ]
+ },
+ {
+  "id": "rc-83",
+  "name": "Pathology Shared Resource (PSR) at the CU Cancer Center - Molecular Testing",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=83",
+  "website": "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/pathology",
+  "categories": [
+   "Genomics, Genetics & Molecular Biology"
+  ],
+  "mission": "The PSR is designed to support the biospecimen handling requirements of any local or multi-institutional research study, biobanking, Investigator Initiated trial, or clinical trial with full integration into the OnCore Clinical Trial Management System.",
+  "services": "Targeted NGS, Precision Medicine, FFPE Sample Processing, Mutation Analysis, Gene Fusion",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Dara Aisner"
+   },
+   {
+    "role": "Manager",
+    "name": "Kurtis Davies"
+   },
+   {
+    "role": "Administrator",
+    "name": "Michaela Montour"
+   }
+  ],
+  "contact": {
+   "Location": "Biosciences 2, Suite 400"
+  },
+  "cancer_center": {
+   "status": "operated",
+   "cc_shared_resource": "Pathology"
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/pathology",
+   "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/pathology-shared-resource"
+  ],
+  "rrids": [
+   {
+    "rrid": "SCR_021995",
+    "label": "Molecular Pathology"
+   }
+  ]
+ },
+ {
+  "id": "rc-85",
+  "name": "Pathology Shared Resource (PSR) at the CU Cancer Center - Research Histology",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=85",
+  "website": "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/pathology",
+  "categories": [
+   "Histology, Pathology & Tissue Processing"
+  ],
+  "mission": "The PSR is designed to support the biospecimen handling requirements of any local or multi-institutional research study, biobanking, Investigator Initiated trial, or clinical trial with full integration into the OnCore Clinical Trial Management System.",
+  "services": "Histology, Tissue grossing/cassetting, Paraffin processing, Sectioning, Routing and staining, Immunohistochemistry, Antibody optimization",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Directors",
+    "name": "M. Scott Lucia and Adrie vanBokhoven"
+   },
+   {
+    "role": "Manager",
+    "name": "E. Erin Smith"
+   },
+   {
+    "role": "Administrator",
+    "name": "Michaela Montour"
+   }
+  ],
+  "contact": {
+   "Location": "RC1 North: P18-5220, P18-5221^02"
+  },
+  "cancer_center": {
+   "status": "operated",
+   "cc_shared_resource": "Pathology"
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/pathology",
+   "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/pathology-shared-resource"
+  ],
+  "rrids": [
+   {
+    "rrid": "SCR_021994",
+    "label": "Research Histology"
+   }
+  ]
+ },
+ {
+  "id": "cc-population-health",
+  "name": "Population Health Shared Resource",
+  "source_url": "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources",
+  "website": "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/population-health",
+  "categories": [],
+  "mission": null,
+  "services": null,
+  "other_sections": {},
+  "staff": [],
+  "contact": {},
+  "cancer_center": {
+   "status": "operated",
+   "cc_shared_resource": "Population Health"
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/colorado-cancer-center/research/shared-resources/population-health"
+  ],
+  "rrids": [
+   {
+    "rrid": "SCR_021992",
+    "label": "Acknowledge PHSR and the National Institutes of Health Cancer Center Support Grant in their manuscripts, including analyst authorship when relevant. You are welcome to use the following statement: “This research was supported by the Population Health Shared Resource"
+   }
+  ]
+ },
+ {
+  "id": "rc-56",
+  "name": "Pre-Clinical Cardiovascular Core",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=56",
+  "website": "https://medschool.cuanschutz.edu/cardiology/research/basic-translational-research/ucd-pre-clinical-cardiovascular-core",
+  "categories": [
+   "Animal Models, Vivarium & Preclinical Services"
+  ],
+  "mission": "The In Vivo Disease Modeling Unit employs state-of-art, validated rodent models of cardiac, pulmonary, renal, and hepatic fibrosis to discover novel pathogenic mechanisms and to assess the efficacy of interventional therapeutics.",
+  "services": null,
+  "other_sections": {
+   "Keywords": "Fibrosis, Pre-clinical studies, In vivo fibrosis models, ECHO imaging, Novel therapies"
+  },
+  "staff": [
+   {
+    "role": "Principal Investigator",
+    "name": "Tim McKinsey"
+   },
+   {
+    "role": "Director",
+    "name": "Maria Cavasin"
+   },
+   {
+    "role": "Administrator",
+    "name": "Kelley Brodsky"
+   }
+  ],
+  "contact": {
+   "Location": "RC2: 8th floor; RC2: vivarium"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/cardiology/research/basic-translational-research/ucd-pre-clinical-cardiovascular-core"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-64",
+  "name": "School of Medicine Metabolomics Core CU Cancer Center Mass Spectrometry Shared Resource",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=64",
+  "website": "https://medschool.cuanschutz.edu/corefacilities/ms-metabolomics/home",
+  "categories": [
+   "Proteomics, Metabolomics & Mass Spectrometry"
+  ],
+  "mission": "The Metabolomics Core utilizes high throughput mass spectrometry-based approaches to profile small molecule metabolites in diverse and complex biological samples.",
+  "services": "High Throughput Metabolomics, In Vitro and In Vivo Stable Isotope Tracing, Absolute Quantitation, Polar Lipidomics, Trace Metal Analysis",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Angelo D'Alessandro"
+   },
+   {
+    "role": "Manager",
+    "name": "Julie Reisz Haines"
+   },
+   {
+    "role": "Administrator",
+    "name": "Shelly Fortner"
+   }
+  ],
+  "contact": {
+   "Location": "RC1 South: L18-1303"
+  },
+  "cancer_center": {
+   "status": "affiliated",
+   "cc_shared_resource": "Mass Spectrometry"
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/corefacilities/ms-metabolomics/home",
+   "https://medschool.cuanschutz.edu/corefacilities/ms-metabolomics"
+  ],
+  "rrids": [
+   {
+    "rrid": "SCR_021988",
+    "label": "Mass Spectrometry Metabolomics Shared Resource Facility"
+   }
+  ]
+ },
+ {
+  "id": "rc-65",
+  "name": "School of Medicine Proteomics Core Cancer Center Mass Spectrometry Shared Resource",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=65",
+  "website": "https://medschool.cuanschutz.edu/corefacilities/ms-proteomics/home",
+  "categories": [
+   "Proteomics, Metabolomics & Mass Spectrometry"
+  ],
+  "mission": "The mission of the University of Colorado School of Medicine Proteomics Core Facility is to provide access to the very latest instrumentation and techniques in proteomics to UC Denver researchers as well as investigators at other institutes and private companies.",
+  "services": "Global Proteomics, Deep Proteomics, Absolute Quantitation, Post-translational Modifications, Protein Identification",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Kirk Hansen"
+   },
+   {
+    "role": "Manager",
+    "name": "Anthony Saviola"
+   },
+   {
+    "role": "Administrator",
+    "name": "Shelly Fortner"
+   }
+  ],
+  "contact": {
+   "Location": "RC1 South: L18-1303"
+  },
+  "cancer_center": {
+   "status": "affiliated",
+   "cc_shared_resource": "Mass Spectrometry"
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/corefacilities/ms-proteomics/home",
+   "https://medschool.cuanschutz.edu/corefacilities/ms-proteomics"
+  ],
+  "rrids": [
+   {
+    "rrid": "SCR_021988",
+    "label": "ECM Proteomics"
+   }
+  ]
+ },
+ {
+  "id": "rc-72",
+  "name": "School of Pharmacy Resources: Computational Chemistry and Biology Core",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=72",
+  "website": "https://pharmacy.cuanschutz.edu/research/core-facilities/computational-chemistry-and-biology-core-facility",
+  "categories": [
+   "Chemical, Structural, and Analytical Sciences",
+   "Education, Training & Consultation Services"
+  ],
+  "mission": "The Computational Chemistry and Biology (CCB) Core Facility provides a wide array of advanced tools and services for computational-based simulations and modeling of chemical and biological systems.",
+  "services": "Molecular modeling, Protein Modeling, Drug Design, Structure-Activity Relationship",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Philip Reigan"
+   }
+  ],
+  "contact": {
+   "Location": "School Of Pharmacy: V20-2104"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://pharmacy.cuanschutz.edu/research/core-facilities/computational-chemistry-and-biology-core-facility"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-73",
+  "name": "School of Pharmacy Resources: Medicinal Chemistry Core Facility",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=73",
+  "website": "https://pharmacy.cuanschutz.edu/drug-discovery/drug-discovery-services/medicinal-chemistry-core-facility",
+  "categories": [
+   "Chemical, Structural, and Analytical Sciences"
+  ],
+  "mission": "Our mission is to provide comprehensive support for medicinal chemistry, encompassing both small molecules and biologics, to advance innovative molecular tools and lead drug therapies toward clinical translation of investigational new drugs for clinical development.",
+  "services": "Chemical Synthesis, LC/MS-MS, HPLC/UV, NMR, Preclinical Safety Assessment",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Michael Wempe"
+   },
+   {
+    "role": "Manager",
+    "name": "Vijay Kumar"
+   },
+   {
+    "role": "Administrator",
+    "name": "Peggy McIntosh"
+   }
+  ],
+  "contact": {
+   "Location": "School Of Pharmacy: V20-2410"
+  },
+  "cancer_center": {
+   "status": "affiliated",
+   "cc_shared_resource": "Drug Discovery and Development"
+  },
+  "urls": [
+   "https://pharmacy.cuanschutz.edu/drug-discovery/drug-discovery-services/medicinal-chemistry-core-facility"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-74",
+  "name": "School of Pharmacy Resources: SSPPS Mass Spectrometry Facility",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=74",
+  "website": "https://pharmacy.cuanschutz.edu/research/core-facilities/mass-spectrometry-facility",
+  "categories": [
+   "Proteomics, Metabolomics & Mass Spectrometry",
+   "Bioinformatics, Biostatistics & Data Science",
+   "Chemical, Structural, and Analytical Sciences",
+   "Education, Training & Consultation Services"
+  ],
+  "mission": "The purpose of the facility is to provide support to the faculty members of the Department of Toxicology and Department of Pharmaceutical Sciences and to the greater University of Colorado.",
+  "services": "Metabolomics, Proteomics, Acetylomics, Lipidomics, Targeted mass spectrometry",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Nichole Reisdorph"
+   },
+   {
+    "role": "Assistant Director",
+    "name": "Richard Reisdorph"
+   }
+  ],
+  "contact": {
+   "Location": "School Of Pharmacy: V20-2260 and V20-2460"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://pharmacy.cuanschutz.edu/research/core-facilities/mass-spectrometry-facility"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-66",
+  "name": "Structural Biology: Biophysics",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=66",
+  "website": "https://medschool.cuanschutz.edu/corefacilities/biophysics/home",
+  "categories": [
+   "Chemical, Structural, and Analytical Sciences",
+   "Education, Training & Consultation Services"
+  ],
+  "mission": "The facility helps investigators select appropriate methods, design experiments, collect high-quality data, troubleshoot assays, and analyze and interpret results.",
+  "services": "Molecular interactions, Quantitative analysis, Biophysics, Macromolecular structure, RNA/DNA/Protein complexes",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Julie Cooper"
+   },
+   {
+    "role": "Manager",
+    "name": "Robb Welty"
+   },
+   {
+    "role": "Administrator",
+    "name": "Shelly Fortner"
+   }
+  ],
+  "contact": {
+   "Location": "RC1 South, L18-5401A"
+  },
+  "cancer_center": {
+   "status": "none",
+   "cc_shared_resource": null
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/corefacilities/biophysics/home"
+  ],
+  "rrids": []
+ },
+ {
+  "id": "rc-61",
+  "name": "Structural Biology: CryoElectron Microscopy (CryoEM)",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=61",
+  "website": "https://medschool.cuanschutz.edu/corefacilities/cryo-em/home",
+  "categories": [
+   "Imaging & Microscopy"
+  ],
+  "mission": "The goal of the facility is to provide access to cutting-edge technology and know-how for determination of high-resolution three-dimensional macromolecular structures.",
+  "services": "Cryo-EM, Macromolecular structure, Protein/RNA/DNA complexes, Macromolecular Interactions, Conformational changes",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Francisco Asturias"
+   },
+   {
+    "role": "Manager",
+    "name": "James Jung"
+   },
+   {
+    "role": "Administrator",
+    "name": "Shelly Fortner"
+   }
+  ],
+  "contact": {
+   "Location": "RC1 South: L18-1302, L18-1302A, L18-1206, L18-1207F"
+  },
+  "cancer_center": {
+   "status": "affiliated",
+   "cc_shared_resource": "Structural Biology"
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/corefacilities/cryo-em/home",
+   "https://medschool.cuanschutz.edu/corefacilities/cryo-em"
+  ],
+  "rrids": [
+   {
+    "rrid": "SCR_021999",
+    "label": "Cryo-EM Structural Biology Shared Resource Facility"
+   }
+  ]
+ },
+ {
+  "id": "rc-62",
+  "name": "Structural Biology: Nuclear Magnetic Resonance (NMR)",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=62",
+  "website": "https://medschool.cuanschutz.edu/corefacilities/nmr/home",
+  "categories": [
+   "Chemical, Structural, and Analytical Sciences",
+   "Education, Training & Consultation Services"
+  ],
+  "mission": "The Biomolecular NMR Core facility provides access to state-of-the-art high field NMR instrumentation for the study of the structure, function and dynamics of macromolecular interactions.",
+  "services": "NMR spectroscopy, Macromolecular structure, Molecular interactions, Drug screening, Macromolecular motions",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "David Jones"
+   },
+   {
+    "role": "Administrator",
+    "name": "Shelly Fortner"
+   }
+  ],
+  "contact": {
+   "Location": "RC1 South: L18-1300"
+  },
+  "cancer_center": {
+   "status": "affiliated",
+   "cc_shared_resource": "Structural Biology"
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/corefacilities/nmr/home",
+   "https://medschool.cuanschutz.edu/corefacilities/nmr"
+  ],
+  "rrids": [
+   {
+    "rrid": "SCR_021997",
+    "label": "NMR Structural Biology Shared Resource Facility"
+   }
+  ]
+ },
+ {
+  "id": "rc-63",
+  "name": "Structural Biology: X-Ray Crystallography",
+  "source_url": "https://researchcores.cuanschutz.edu/Home/Details?coreId=63",
+  "website": "https://medschool.cuanschutz.edu/corefacilities/x-ray-crystallography/home",
+  "categories": [
+   "Chemical, Structural, and Analytical Sciences",
+   "Education, Training & Consultation Services"
+  ],
+  "mission": "The Structural Biology X-ray Crystallography Core facility is fully equipped for biomolecular crystallization, crystal screening, data collection, data processing, structure-determination and model building.",
+  "services": "Macromolecular crystallography , Structural biology, Drug-receptor interactions, Synchrotron data collection, DNA/RNA/protein",
+  "other_sections": {},
+  "staff": [
+   {
+    "role": "Director",
+    "name": "Rui Zhao"
+   },
+   {
+    "role": "Manager",
+    "name": "James Jung"
+   },
+   {
+    "role": "Administrator",
+    "name": "Shelly Fortner"
+   }
+  ],
+  "contact": {
+   "Location": "RC1 South: L18-1201, L18-1201A, L18-1201B, L18-1201C, L18-1301, L18-1202"
+  },
+  "cancer_center": {
+   "status": "affiliated",
+   "cc_shared_resource": "Structural Biology"
+  },
+  "urls": [
+   "https://medschool.cuanschutz.edu/corefacilities/x-ray-crystallography/home",
+   "https://medschool.cuanschutz.edu/corefacilities/x-ray-crystallography"
+  ],
+  "rrids": [
+   {
+    "rrid": "SCR_021998",
+    "label": "X-ray Crystallography Shared Resource Facility"
+   }
+  ]
+ }
+]
