@@ -5,6 +5,8 @@ uv run --extra sr python shared_resources/server.py      # stdio transport
 
 from __future__ import annotations
 
+import os
+import socket
 import sys
 from pathlib import Path
 from typing import Literal
@@ -54,4 +56,20 @@ def get_shared_resource(id: str, include_page_text: bool = False) -> dict:
 
 
 if __name__ == "__main__":
-    mcp.run()
+    if len(sys.argv) == 3 and sys.argv[1] == "--http":
+        from mcp.server.transport_security import TransportSecuritySettings
+
+        host, port = sys.argv[2].rsplit(":", 1)
+        # DNS-rebinding check: accept the bind IP and this machine's tailnet names.
+        # Extra names (e.g. the MagicDNS name) via MCP_ALLOWED_HOSTS, comma-separated.
+        names = [host, "localhost", "127.0.0.1", socket.gethostname()]
+        names += [n for n in os.environ.get("MCP_ALLOWED_HOSTS", "").split(",") if n]
+        allowed = [f"{n}:{port}" for n in names]
+        mcp.run(
+            "streamable-http",
+            host=host,
+            port=int(port),
+            transport_security=TransportSecuritySettings(allowed_hosts=allowed),
+        )
+    else:
+        mcp.run()
