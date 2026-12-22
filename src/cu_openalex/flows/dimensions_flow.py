@@ -23,6 +23,7 @@ from prefect.settings import PREFECT_API_URL, PREFECT_LOGGING_TO_API_ENABLED, te
 from .. import storage
 from ..config import Settings, get_settings
 from ..openalex import dimensions, snapshot
+from ..openalex.retry import execute_remote_read
 
 
 @flow(name="openalex-dimension")
@@ -48,7 +49,9 @@ def dimension_flow(
     # In-memory DuckDB: stateless, no contention with the state DB lock.
     con = storage.duckdb_connect(s, database=":memory:")
     try:
-        con.execute(f"CREATE TEMP TABLE _dim AS {dimensions.dimension_scan_sql(spec, urls)}")
+        execute_remote_read(
+            con, f"CREATE TEMP TABLE _dim AS {dimensions.dimension_scan_sql(spec, urls)}"
+        )
         rows = con.execute("SELECT count(*) FROM _dim").fetchone()[0]
         con.execute(f"COPY _dim TO '{target}' (FORMAT parquet)")
     finally:
