@@ -23,6 +23,7 @@ import polars as pl
 from . import storage
 from .config import Settings, get_settings
 from .openalex import snapshot
+from .openalex.retry import execute_remote_read
 
 
 def init_schema(con: duckdb.DuckDBPyConnection) -> None:
@@ -219,8 +220,8 @@ def ingest_raw_works_part(
     ``work_id, updated_date, raw_json``. Requires ``target_authors``. Skips
     writing a file when the part has no CU works. Returns rows captured.
     """
-    con.execute(
-        f"CREATE OR REPLACE TEMP TABLE _raw AS {snapshot.works_raw_scan_sql([part_url])}"
+    execute_remote_read(
+        con, f"CREATE OR REPLACE TEMP TABLE _raw AS {snapshot.works_raw_scan_sql([part_url])}"
     )
     n = int(con.execute("SELECT count(*) FROM _raw").fetchone()[0])
     if n:

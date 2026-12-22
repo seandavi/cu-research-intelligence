@@ -20,6 +20,7 @@ from dataclasses import dataclass
 import httpx
 
 from ..config import Settings, get_settings
+from .retry import retry_transient
 
 _UPDATED_DATE_RE = re.compile(r"updated_date=(\d{4}-\d{2}-\d{2})")
 
@@ -109,6 +110,7 @@ def parse_manifest(manifest: dict, *, bucket: str) -> list[ManifestEntry]:
     return sorted(entries, key=lambda e: (e.updated_date, e.s3_url))
 
 
+@retry_transient
 def fetch_manifest(
     entity: str = "works", *, settings: Settings | None = None
 ) -> list[ManifestEntry]:

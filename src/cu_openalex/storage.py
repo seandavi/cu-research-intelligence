@@ -197,6 +197,9 @@ def duckdb_connect(
     s = settings or get_settings()
     con = duckdb.connect(database or str(state_db_path(s)))
     con.execute("INSTALL httpfs; LOAD httpfs;")
+    # DuckDB's defaults, pinned. Don't raise http_retries to ride out an outage: a
+    # failed scan repeats it ~64 times before raising. openalex/retry.py covers that.
+    con.execute("SET http_timeout = 30; SET http_retries = 3;")
     # Bound memory and let large scans spill to disk rather than OOM. The default
     # is ~70% of system RAM (leaving OS headroom) — much higher than DuckDB would
     # need for a per-part scan, but enough for the curate's full-corpus rebuild.
