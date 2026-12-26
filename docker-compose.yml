@@ -14,7 +14,10 @@ services:
   # FastAPI + DuckDB. Internal only — the web service proxies /api to it, so it
   # needs no public Traefik route (keeps one origin, simpler CORS).
   api:
-    build: .
+    build:
+      context: .
+      additional_contexts:
+        serving: ./data/cancer_center  # baked serving.duckdb; data/ may be a symlink
     image: cu-openalex-api:latest
     restart: unless-stopped
     environment:
