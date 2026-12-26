@@ -37,8 +37,11 @@ RUN .venv/bin/python -c "import duckdb; duckdb.connect().execute('INSTALL fts')"
 
 # Bake the serving artifact in (ADR-0023): the curated marts + FTS index as one
 # read-only DuckDB file, produced on the host by the build/bake step. Read-only
-# at runtime via cancer_center.queries.connect(); no volume mount needed.
-COPY data/cancer_center/serving.duckdb /app/data/cancer_center/serving.duckdb
+# at runtime via cancer_center.queries.connect(); no volume mount needed. It comes
+# from the named `serving` context (docker-compose.yml), not the main one: data/ may
+# be a symlink to another disk, and Docker does not follow links out of a context.
+# Plain docker: `docker build --build-context serving=data/cancer_center .`
+COPY --from=serving serving.duckdb /app/data/cancer_center/serving.duckdb
 
 EXPOSE 8000
 
