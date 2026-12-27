@@ -73,3 +73,10 @@ the conversation going; failures degrade to no suggestions.
   safe.
 - **Letting the model run arbitrary SQL.** Rejected outright — the read-only
   guard is non-negotiable for a shared tool.
+
+## Update 2026-12-26: Vertex AI
+
+Gemini is now called through Vertex AI (project `cdsci-infra`) with `GOOGLE_VERTEX_API_KEY`, not through
+Google AI Studio with `GEMINI_API_KEY`: the AI Studio key billed the Bioconductor U24 project and its spending
+cap returned 429s. The default model is `gemini-3.5-flash`, because Vertex does not offer `gemini-2.5-flash`
+to this project.

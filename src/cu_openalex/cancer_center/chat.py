@@ -8,7 +8,7 @@ read-only ``SELECT`` / ``WITH`` statement — the model never gets write access.
 
 The model id defaults to a current Gemini model and is overridable via
 ``CU_OPENALEX_CHAT_MODEL``. The API key is read **server-side** from
-``GEMINI_API_KEY`` (or ``GOOGLE_API_KEY``) — end users never supply it.
+``GOOGLE_VERTEX_API_KEY`` (Vertex AI) — end users never supply it.
 """
 
 from __future__ import annotations
@@ -24,17 +24,17 @@ from . import queries as q
 
 # `or` (not a get-default): docker-compose always *sets* this var, passing an
 # empty string when unset, which would otherwise override the fallback with "".
-DEFAULT_MODEL = os.environ.get("CU_OPENALEX_CHAT_MODEL") or "gemini-2.5-flash"
+DEFAULT_MODEL = os.environ.get("CU_OPENALEX_CHAT_MODEL") or "gemini-3.5-flash"
 MAX_RESULT_ROWS = 200
 MAX_TOOL_ITERS = 6
-# Generous output budget — Gemini 2.5's "thinking" tokens draw from this, so a
+# Generous output budget — Gemini's "thinking" tokens draw from this, so a
 # low cap can truncate the actual answer mid-sentence.
 MAX_OUTPUT_TOKENS = 20000
 
 
 def _api_key() -> str | None:
-    """The server-side Gemini key (GEMINI_API_KEY preferred, GOOGLE_API_KEY ok)."""
-    return os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
+    """The server-side Vertex AI key."""
+    return os.environ.get("GOOGLE_VERTEX_API_KEY") or None
 
 
 # Statements/keywords that must never appear — defense in depth on top of the
@@ -188,7 +188,7 @@ def ask(question: str, history: list[dict] | None = None, model: str | None = No
 
     Uses Gemini function-calling with the read-only ``query_database`` tool.
     ``history`` is an optional list of ``{role, text}`` turns. The Gemini key is
-    read server-side (``GEMINI_API_KEY``/``GOOGLE_API_KEY``); returns a
+    read server-side (``GOOGLE_VERTEX_API_KEY``); returns a
     :class:`ChatResult`.
     """
     try:
@@ -200,10 +200,10 @@ def ask(question: str, history: list[dict] | None = None, model: str | None = No
     if not _api_key():
         return ChatResult(
             answer="",
-            error="The chat service is not configured (no Gemini API key on the server).",
+            error="The chat service is not configured (no Vertex AI key on the server).",
         )
 
-    client = genai.Client(api_key=_api_key())
+    client = genai.Client(vertexai=True, api_key=_api_key())
     tool = types.Tool(
         function_declarations=[
             types.FunctionDeclaration(

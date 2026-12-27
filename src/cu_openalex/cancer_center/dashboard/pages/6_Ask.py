@@ -26,7 +26,7 @@ def main() -> None:
 
     if not chat._api_key():
         st.warning(
-            "The chat service isn't configured (no `GEMINI_API_KEY` on the server). "
+            "The chat service isn't configured (no `GOOGLE_VERTEX_API_KEY` on the server). "
             "You can still explore the data on the other pages."
         )
 

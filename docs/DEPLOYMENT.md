@@ -121,12 +121,13 @@ ever need to refresh without rebuilding the image, mount the file read-only —
 `./data/cancer_center/serving.duckdb:/app/data/cancer_center/serving.duckdb:ro` —
 the fallback noted in ADR-0023.)
 
-**Enable the NL→SQL chat (`/api/chat`).** Provide a server-side Gemini key — end
+**Enable the NL→SQL chat (`/api/chat`).** Provide a server-side Vertex AI key
+(GSM secret `cdsci-vertexai-api-key-cu-research`) — end
 users never supply one. Create `.env` (gitignored) next to the compose file:
 
 ```
-GEMINI_API_KEY=...
-# optional: CU_OPENALEX_CHAT_MODEL=gemini-2.5-flash
+GOOGLE_VERTEX_API_KEY=...
+# optional: CU_OPENALEX_CHAT_MODEL=gemini-3.5-flash
 ```
 
 Then `docker compose up -d`. Without the key, every other endpoint still works;
