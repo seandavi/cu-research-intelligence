@@ -180,7 +180,7 @@ Pages: leadership **overview**, **publications** over time, **program
 collaboration** (the intra/inter heatmap + trends), research **expertise**,
 co-authorship **networks**, a **member** directory, and **Ask** — a
 natural-language interface that turns questions into read-only SQL with Gemini
-(set `GEMINI_API_KEY` on the server; model via `CU_OPENALEX_CHAT_MODEL`).
+(set `GOOGLE_VERTEX_API_KEY` on the server; model via `CU_OPENALEX_CHAT_MODEL`).
 
 **Method & caveats** (ADR-0013): members are matched by ORCID + name with a
 recorded confidence tier, plus evidence from the Research Team's vetted
@@ -210,7 +210,7 @@ to views over the curated Parquet:
 uv run --extra api uvicorn cu_openalex.cancer_center.api:app --reload
 # GET /api/kpi · /api/program-summary · /api/program-collaboration-matrix
 # GET /api/publications-by-year · /api/top-topics · /api/members · /api/meta
-# POST /api/chat  {question}   (NL→SQL via Gemini; needs GEMINI_API_KEY)
+# POST /api/chat  {question}   (NL→SQL via Gemini; needs GOOGLE_VERTEX_API_KEY)
 ```
 
 ### React frontend (`web/`)
@@ -238,7 +238,7 @@ docker compose up -d --build
 The shipped labels target the center's Traefik: external network `proxy`,
 TLS-ALPN cert resolver `cloudflare`, served at
 **<https://insights.uccc.cancerdatasci.org>** under the `<app>.uccc.cancerdatasci.org`
-umbrella. Set `GEMINI_API_KEY` (for chat) and optionally gate the `web` router
+umbrella. Set `GOOGLE_VERTEX_API_KEY` (for chat) and optionally gate the `web` router
 behind `dashboard-auth@file` for an EAB/leadership audience.
 
 Full prerequisites, DNS, first-time TLS issuance, data refresh, and

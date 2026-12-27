@@ -21,9 +21,9 @@ services:
     image: cu-openalex-api:latest
     restart: unless-stopped
     environment:
-      # Server-side Gemini key — enables /api/chat. End users never supply it.
-      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
-      # Optional: override the chat model (default gemini-2.5-flash).
+      # Vertex AI key for Gemini — enables /api/chat. End users never supply it.
+      GOOGLE_VERTEX_API_KEY: ${GOOGLE_VERTEX_API_KEY:-}
+      # Optional: override the chat model (default gemini-3.5-flash).
       CU_OPENALEX_CHAT_MODEL: ${CU_OPENALEX_CHAT_MODEL:-}
       # --- Application backend (ADR-0026): auth + editable profiles ------------
       # The tier activates only when an overlay DB password is present. Secrets
